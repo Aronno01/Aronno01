@@ -1,53 +1,53 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/signal-hero-dark.svg">
-  <img src="./assets/signal-hero.svg" alt="Aronno — I build engineering software. Materials science, numerical methods, tools." width="100%">
+  <img src="./assets/lab-hero.svg" alt="Aronno — Engineering through code. Materials science, scientific software, numerical analysis and automation." width="100%">
 </picture>
 
-I’m Aronno. I build scientific software for materials engineering, numerical analysis and practical automation. I focus on tools you can run, inspect and reproduce.
+**I’m Aronno, a Materials Science & Engineering student building tools for scientific analysis and practical automation.**  
+I like making engineering ideas tangible: working software, interpretable data, and reproducible results.
 
-## Start here
+[**Launch MatLens**](https://aronno01.github.io/MatLens/) · [Explore my repositories](https://github.com/Aronno01?tab=repositories) · [Reproduce a benchmark](https://github.com/Aronno01/MatLens#try-the-scientific-workflow)
 
-- **[Try MatLens ↗](https://aronno01.github.io/MatLens/)** — tensile-test analysis in your browser, no installation.
-- **[Reproduce a benchmark ↗](https://github.com/Aronno01/MatLens#try-the-scientific-workflow)** — use the same synthetic data and settings.
-- **[Explore AV-Combiner ↗](https://github.com/Aronno01/AV-Combiner)** — a Windows utility for joining video and audio.
+---
 
-## 01 / MatLens
+## 01 · Flagship project / MatLens
 
-**Scientific tensile analysis** · v0.2.0 · [54 passing automated tests](https://github.com/Aronno01/MatLens/blob/main/docs/verification.md)
+**Scientific tensile analysis in your browser** · v0.2.0 · [54 automated tests](https://github.com/Aronno01/MatLens/blob/main/docs/verification.md)
 
-MatLens turns force–extension or stress–strain observations into fitted mechanical properties, residual plots, sensitivity analyses and reproducible exports. Processing stays in your browser. It is an educational and exploratory tool, not a certified testing system.
+Analyse stress–strain and force–extension data, investigate the chosen fitting interval, inspect residuals, explore sensitivity, and export reproducible results. All computation stays in the browser. MatLens is an exploratory engineering tool, not certified testing software.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/benchmark-readable-dark.svg">
-  <img src="./assets/benchmark-readable.svg" width="100%" alt="Synthetic tensile benchmark: corrected crosshead and direct extensometer reach 200 MPa at 0.100% strain (200 GPa); uncorrected crosshead at 0.125% (160 GPa).">
-</picture>
+<img src="./assets/lab-benchmark.svg" alt="Synthetic benchmark: corrected crosshead and direct extensometer return 200 GPa, versus 160 GPa for uncorrected crosshead. Chart of stress in MPa against strain in percent." width="100%">
 
-**160 → 200 GPa:** accounting for machine compliance recovers the intended synthetic specimen stiffness. A direct extensometer needs no machine correction. The chart uses synthetic data, not experimental results.
+A synthetic 200 GPa specimen illustrates why machine compliance matters: ignoring it gives 160 GPa, and the correct compensation recovers 200 GPa.
 
-[**Open MatLens ↗**](https://aronno01.github.io/MatLens/) · [Source](https://github.com/Aronno01/MatLens) · [Methodology](https://github.com/Aronno01/MatLens/blob/main/docs/methodology.md)
+[**Open MatLens ↗**](https://aronno01.github.io/MatLens/) · [Source code](https://github.com/Aronno01/MatLens) · [Methodology](https://github.com/Aronno01/MatLens/blob/main/docs/methodology.md)
 
-### Reproduce it yourself
+<details>
+<summary><b>Reproduce the synthetic benchmark</b></summary>
 
-Use a rectangular specimen of **10 × 2 mm** and **50 mm** gauge length. Import as raw force–extension with the correct measurement source.
+Use a rectangular specimen of **10 × 2 mm** and a **50 mm** gauge length. Import as raw force–extension with the correct measurement source.
 
 - [Crosshead data](https://github.com/Aronno01/MatLens/blob/main/examples/synthetic-crosshead.csv): stiffness **0 N/mm → 160 GPa**; **320,000 N/mm → 200 GPa**.
 - [Extensometer data](https://github.com/Aronno01/MatLens/blob/main/examples/synthetic-extensometer.csv): **0 N/mm → 200 GPa**; positive stiffness is rejected.
-- [Full verification record](https://github.com/Aronno01/MatLens/blob/main/docs/verification.md): regression, sensitivity, proof stress and test instructions.
+- [Verification record](https://github.com/Aronno01/MatLens/blob/main/docs/verification.md): regression, sensitivity, proof stress and test instructions.
 
-## 02 / AV-Combiner
+</details>
 
-**Two streams. One output.** A desktop tool for combining video and audio with FFmpeg, including stream-copy when formats are compatible.
+## 02 · Desktop utility / AV-Combiner
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/av-readable-dark.svg">
-  <img src="./assets/av-readable.svg" width="100%" alt="Video and audio inputs feed FFmpeg to produce a single output file.">
-</picture>
+**Two streams. One output.** A Windows desktop utility designed to combine video and audio through FFmpeg, including stream-copy for compatible formats.
+
+<img src="./assets/lab-av.svg" alt="Video and audio feed FFmpeg to produce a combined media file; intended workflow." width="100%">
 
 [**Windows release ↗**](https://github.com/Aronno01/AV-Combiner/releases/tag/v1.0.0) · [Source & setup](https://github.com/Aronno01/AV-Combiner)
 
-## Toolkit
+The portable release is available; the current source has a documented startup blocker. See the repository notes for details.
 
-- **Build:** JavaScript · Python · HTML/CSS · SVG · FFmpeg.
-- **Explore:** mechanics of materials · experimental data · numerical methods · engineering visualization.
+---
 
-**Define. Model. Test. Document.**
+## My working toolkit
+
+**Engineering:** mechanics of materials · numerical methods · experimental data · visualization  
+**Development:** Python · JavaScript · HTML/CSS · SVG · FFmpeg  
+**Principles:** preserve raw measurements · document assumptions · verify against known benchmarks
+
+> Model what matters. Build something useful. Verify the result.

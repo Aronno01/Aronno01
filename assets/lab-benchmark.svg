@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" role="img" aria-labelledby="title desc">
+<title id="title">MatLens synthetic tensile benchmark</title>
+<desc id="desc">Two linear synthetic curves comparing 200 GPa corrected or direct specimen measurement and 160 GPa uncorrected crosshead. At 200 MPa the corresponding strains are 0.100 and 0.125 percent.</desc>
+<defs><linearGradient id="bg" x2="100%" y2="100%"><stop stop-color="#14223a"/><stop offset="1" stop-color="#0b172a"/></linearGradient></defs>
+<rect x="1" y="1" width="798" height="418" rx="14" fill="url(#bg)" stroke="#32496f"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="28" y="33" font-size="13" font-weight="700" letter-spacing="1.4" fill="#9fbcff">MATLENS / VERIFICATION 01</text>
+<text x="28" y="66" font-size="26" font-weight="700" fill="#f2f6ff">Machine compliance correction</text>
+<text x="28" y="94" font-size="17" fill="#c3d4f3">Stress (MPa)</text>
+<text x="772" y="94" font-size="15" text-anchor="end" font-weight="700" fill="#95a9cb">SYNTHETIC DATA</text>
+<g font-size="17" fill="#bdcbe4" stroke="none">
+<path d="M83 115H747M83 165H747M83 215H747M83 265H747M83 315H747M83 115V315M215.8 115V315M348.6 115V315M481.4 115V315M614.2 115V315M747 115V315" fill="none" stroke="#354963" stroke-width="1"/>
+<text x="71" y="121" text-anchor="end">200</text><text x="71" y="171" text-anchor="end">150</text><text x="71" y="221" text-anchor="end">100</text><text x="71" y="271" text-anchor="end">50</text><text x="71" y="321" text-anchor="end">0</text>
+<text x="83" y="343" text-anchor="middle">0</text><text x="215.8" y="343" text-anchor="middle">0.025</text><text x="348.6" y="343" text-anchor="middle">0.050</text><text x="481.4" y="343" text-anchor="middle">0.075</text><text x="614.2" y="343" text-anchor="middle">0.100</text><text x="747" y="343" text-anchor="middle">0.125</text></g>
+<path d="M83 115V315H747" stroke="#8ca7ce" stroke-width="1.6" fill="none"/>
+<path d="M83 315L614.2 115" stroke="#85b0ff" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M83 315L747 115" stroke="#f5b982" stroke-width="4" stroke-dasharray="9 7" stroke-linecap="round" fill="none"/>
+<circle cx="614.2" cy="115" r="5" fill="#85b0ff"/><circle cx="747" cy="115" r="5" fill="#f5b982"/>
+<rect x="106" y="120" width="302" height="64" rx="8" fill="#101c30" stroke="#3e557b"/>
+<path d="M120 140h32" stroke="#85b0ff" stroke-width="4"/><text x="161" y="146" font-size="18" font-weight="700" fill="#b6d0ff">200 GPa · corrected / direct</text>
+<path d="M120 166h32" stroke="#f5b982" stroke-width="4" stroke-dasharray="7 5"/><text x="161" y="172" font-size="18" font-weight="700" fill="#f5b982">160 GPa · uncorrected</text>
+<text x="415" y="381" font-size="21" text-anchor="middle" font-weight="700" fill="#f2f6ff">Engineering strain (%)</text>
+<text x="772" y="402" font-size="11" text-anchor="end" letter-spacing=".85" fill="#91a8ce">DETERMINISTIC DEMONSTRATION</text>
+</g></svg>

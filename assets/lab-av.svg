@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="188" viewBox="0 0 800 188" role="img" aria-labelledby="title desc">
+<title id="title">AV-Combiner workflow concept</title><desc id="desc">Video and audio streams feed an FFmpeg processing step to create a combined media file.</desc>
+<defs><linearGradient id="bg" x2="100%" y2="100%"><stop stop-color="#14223a"/><stop offset="1" stop-color="#0b172a"/></linearGradient></defs>
+<rect x="1" y="1" width="798" height="186" rx="14" fill="url(#bg)" stroke="#32496f"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="25" y="28" font-size="13" letter-spacing="1.25" font-weight="700" fill="#a9c1ff">AV-COMBINER / DATA FLOW</text>
+<g font-weight="700" font-size="23">
+<rect x="25" y="43" width="183" height="56" rx="9" fill="#1c2d4b" stroke="#41608e"/><path d="M38 56h27v29H38zM47 62l11 9-11 8z" stroke="#8fb2ff" stroke-width="2" fill="none"/><text x="81" y="79" fill="#f0f5ff">Video</text>
+<rect x="25" y="112" width="183" height="56" rx="9" fill="#1c2d4b" stroke="#41608e"/><path d="M38 141h6l5-14 6 27 6-19 6 6h5" fill="none" stroke="#e7b080" stroke-width="2.5"/><text x="81" y="149" fill="#f0f5ff">Audio</text>
+<path d="M208 71h28q15 0 15 15v21h42M208 140h28q15 0 15-15v-18" fill="none" stroke="#7392c3" stroke-width="2.5"/>
+<rect x="293" y="75" width="213" height="64" rx="9" fill="#4774e6" stroke="#91b5ff"/><text x="399.5" y="115" fill="white" text-anchor="middle">FFmpeg</text>
+<path d="M519 107h45m-11-9 11 9-11 9" fill="none" stroke="#a9bfe0" stroke-width="2.5"/><rect x="579" y="61" width="196" height="91" rx="10" fill="#1c2d4b" stroke="#41608e"/><text x="677" y="101" fill="#f0f5ff" text-anchor="middle">Combined file</text>
+<path d="M668 112v22l18-11z" fill="#a3bfff"/></g>
+</g></svg>
