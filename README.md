@@ -1,42 +1,64 @@
-<p align="center">
-  <img src="./assets/profile-banner.svg" alt="Aronno — Engineering through code. Materials science, software, and scientific computing." width="100%">
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/lab-hero-dark.svg">
+  <img alt="Aronno — Engineering with evidence. Materials science and software." src="./assets/lab-hero.svg" width="100%">
+</picture>
 
 <p align="center">
-  <a href="https://github.com/Aronno01/MatLens"><b>MatLens</b></a> &nbsp;·&nbsp;
-  <a href="https://aronno01.github.io/MatLens/"><b>Live demo</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/Aronno01?tab=repositories"><b>All repositories</b></a>
+  <a href="https://aronno01.github.io/MatLens/"><b>Explore MatLens ↗</b></a> &nbsp; / &nbsp;
+  <a href="https://github.com/Aronno01?tab=repositories"><b>Explore source ↗</b></a>
 </p>
 
-## 01 / About me
+### An applied engineering lab.
 
-I build practical software at the intersection of **materials science, scientific computing, and automation**. I am interested in turning experimental data and technical workflows into transparent, reproducible tools.
-
-## 02 / Featured builds
-
-[![MatLens — scientific tensile analysis](./assets/matlens-card.svg)](https://github.com/Aronno01/MatLens)
-
-**MatLens** reconstructs engineering stress–strain data, evaluates regression and fitting-range sensitivity, and exports reproducible results. It includes synthetic examples with analytically known answers and **54 passing automated tests** in v0.2.0. Intended for exploratory and educational use, not certified testing.
-
-[**Launch the live app ↗**](https://aronno01.github.io/MatLens/) · [Source code ↗](https://github.com/Aronno01/MatLens) · [Verification guide ↗](https://github.com/Aronno01/MatLens/blob/main/docs/verification.md)
-
-[![AV-Combiner — media automation](./assets/av-combiner-card.svg)](https://github.com/Aronno01/AV-Combiner)
-
-**AV-Combiner** is a desktop utility for combining audio and video files using FFmpeg.
-
-[**Explore the repository ↗**](https://github.com/Aronno01/AV-Combiner)
-
-## 03 / Engineering toolkit
-
-![JavaScript, Python, FFmpeg and numerical methods](./assets/toolkit.svg)
-
-**Technical interests:** mechanical behaviour, experimental data analysis, regression, SVG and Canvas visualization, browser applications, and practical automation.
-
-## 04 / How I build
-
-![Define, model, verify, document](./assets/workflow.svg)
-
-**Build something useful. Make the assumptions explicit. Test the results. Document what matters.**
+I build at the intersection of materials science and software. My focus is **practical computational tools with clear assumptions, verified results and documented limitations.**
 
 ---
-<p align="center"><sub>ARONNO01 · MATERIALS SCIENCE × SOFTWARE ENGINEERING</sub></p>
+
+## Selected work / 01
+
+<a href="https://github.com/Aronno01/MatLens">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/matlens-benchmark-dark.svg">
+  <img alt="MatLens synthetic benchmark: uncorrected crosshead 160 GPa, direct extensometer and corrected crosshead 200 GPa. 54 automated tests." src="./assets/matlens-benchmark.svg" width="100%">
+</picture>
+</a>
+
+**MatLens / Scientific computing**
+
+A browser-based tensile-test analysis workspace. In this constructed reference example, uncorrected crosshead displacement gives **160 GPa**; the source-aware machine correction recovers **200 GPa**, matching the direct extensometer. The result is a synthetic verification, not an experimental or certification claim.
+
+`JavaScript` · `Regression` · `Stress–strain` · `Local-first data analysis`
+
+[**Launch the application ↗**](https://aronno01.github.io/MatLens/) &nbsp;·&nbsp; [Reproduce the test ↗](https://github.com/Aronno01/MatLens/blob/main/docs/verification.md) &nbsp;·&nbsp; [Source ↗](https://github.com/Aronno01/MatLens)
+
+---
+
+## Selected work / 02
+
+<a href="https://github.com/Aronno01/AV-Combiner">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/av-flow-dark.svg">
+  <img alt="AV-Combiner: video and audio inputs through FFmpeg to one output file." src="./assets/av-flow.svg" width="100%">
+</picture>
+</a>
+
+**AV-Combiner / Practical automation**
+
+A desktop application for combining video and audio files using FFmpeg. A small tool built around a straightforward problem.
+
+`Python` · `FFmpeg` · `Desktop`
+
+[**Explore the source ↗**](https://github.com/Aronno01/AV-Combiner)
+
+---
+
+## Toolbox & direction
+
+| Build | Explore |
+| :--- | :--- |
+| JavaScript · Python · HTML/CSS · SVG | Mechanics · numerical methods · experimental data |
+| Browser data tools · media automation | Reproducibility · engineering visualization |
+
+**Define the problem. Model it. Verify the result. Document the limits.**
+
+<sub>ARONNO01 / APPLIED ENGINEERING LAB</sub>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="405" viewBox="0 0 1000 405" role="img" aria-labelledby="title desc"><title id="title">MatLens synthetic benchmark: 160 versus 200 GPa</title><desc id="desc">Genuine synthetic force-extension benchmark: crosshead uncorrected reaches 200 MPa at 0.125 percent strain; extensometer and corrected crosshead reach 200 MPa at 0.100 percent strain.</desc>
+<rect x="1" y="1" width="998" height="403" rx="14" fill="#f4f2ec" stroke="#c8cbd1"/>
+<path d="M377 0V405" stroke="#c8cbd1"/>
+<g font-family="Arial, Helvetica, sans-serif">
+ <text x="28" y="35" font-size="13" fill="#204af1" font-weight="700" letter-spacing="2">CASE 01 / MATLENS</text>
+ <text x="28" y="76" font-size="30" font-weight="700" letter-spacing="-1.2" fill="#111a25">A model worth</text>
+ <text x="28" y="110" font-size="30" font-weight="700" letter-spacing="-1.2" fill="#111a25">verifying.</text>
+ <text x="28" y="171" font-size="41" font-weight="700" fill="#ad451b">160</text><text x="108" y="171" font-size="19" fill="#53616f">GPa</text>
+ <text x="28" y="192" font-size="12" font-weight="700" fill="#53616f">UNCORRECTED CROSSHEAD</text>
+ <path d="M29 209V225M24 220L29 225L34 220" fill="none" stroke="#53616f" stroke-width="2"/>
+ <text x="28" y="274" font-size="52" font-weight="700" fill="#204af1">200</text><text x="127" y="274" font-size="19" fill="#53616f">GPa</text>
+ <text x="28" y="297" font-size="12" font-weight="700" fill="#53616f">CORRECTED / EXTENSOMETER</text>
+ <rect x="28" y="323" width="320" height="50" rx="5" fill="#e0e7ff"/>
+ <text x="43" y="345" font-size="18" font-weight="700" fill="#204af1">54 automated tests</text>
+ <text x="43" y="362" font-size="11" fill="#53616f">v0.2.0 · REPRODUCIBLE REFERENCE</text>
+ <text x="405" y="35" fill="#111a25" font-size="19" font-weight="700">Synthetic tensile benchmark</text>
+ <text x="405" y="60" fill="#53616f" font-size="13">Same specimen · Area 20 mm² · Gauge length 50 mm</text>
+ <path d="M405 84h31" stroke="#204af1" stroke-width="3"/><text x="443" y="89" fill="#111a25" font-size="12">Extensometer / corrected crosshead</text>
+ <path d="M712 84h31" stroke="#ad451b" stroke-width="3" stroke-dasharray="7 6"/><text x="750" y="89" fill="#111a25" font-size="12">Uncorrected crosshead</text>
+ <path d="M405 315H950" stroke="#d8dce1" stroke-width="1"/><text x="396" y="319" font-size="11" text-anchor="end" fill="#53616f">0</text><path d="M405 265.5H950" stroke="#d8dce1" stroke-width="1"/><text x="396" y="269.5" font-size="11" text-anchor="end" fill="#53616f">50</text><path d="M405 216H950" stroke="#d8dce1" stroke-width="1"/><text x="396" y="220" font-size="11" text-anchor="end" fill="#53616f">100</text><path d="M405 166.5H950" stroke="#d8dce1" stroke-width="1"/><text x="396" y="170.5" font-size="11" text-anchor="end" fill="#53616f">150</text><path d="M405 117H950" stroke="#d8dce1" stroke-width="1"/><text x="396" y="121" font-size="11" text-anchor="end" fill="#53616f">200</text>
+ <path d="M405 315V117" stroke="#d8dce1" stroke-width="1"/><text x="405" y="335" font-size="11" text-anchor="middle" fill="#53616f">0</text><path d="M514 315V117" stroke="#d8dce1" stroke-width="1"/><text x="514" y="335" font-size="11" text-anchor="middle" fill="#53616f">0.025</text><path d="M623 315V117" stroke="#d8dce1" stroke-width="1"/><text x="623" y="335" font-size="11" text-anchor="middle" fill="#53616f">0.050</text><path d="M732 315V117" stroke="#d8dce1" stroke-width="1"/><text x="732" y="335" font-size="11" text-anchor="middle" fill="#53616f">0.075</text><path d="M841 315V117" stroke="#d8dce1" stroke-width="1"/><text x="841" y="335" font-size="11" text-anchor="middle" fill="#53616f">0.100</text><path d="M950 315V117" stroke="#d8dce1" stroke-width="1"/><text x="950" y="335" font-size="11" text-anchor="middle" fill="#53616f">0.125</text>
+ <path d="M405 117V315H950" fill="none" stroke="#53616f" stroke-width="1.4"/>
+ <path d="M405 315L841 117" fill="none" stroke="#204af1" stroke-width="4" stroke-linecap="round"/>
+ <path d="M405 315L950 117" fill="none" stroke="#ad451b" stroke-width="4" stroke-dasharray="8 7" stroke-linecap="round"/>
+ <circle cx="841" cy="117" r="5" fill="#204af1"/><circle cx="950" cy="117" r="5" fill="#ad451b"/>
+ <text x="835" y="109" text-anchor="end" font-weight="700" font-size="13" fill="#204af1">200 GPa</text>
+ <text x="942" y="137" text-anchor="end" font-weight="700" font-size="13" fill="#ad451b">160 GPa</text>
+ <text x="677.5" y="357" text-anchor="middle" font-size="13" font-weight="700" fill="#111a25">Engineering strain (%)</text>
+ <text x="405" y="106" font-size="11" fill="#53616f">Stress (MPa)</text>
+ <text x="405" y="382" font-size="11" fill="#53616f">SYNTHETIC DATA · NOT EXPERIMENTAL OR CERTIFICATION EVIDENCE</text>
+</g></svg>

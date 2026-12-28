@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="350" viewBox="0 0 1000 350" role="img" aria-labelledby="title desc"><title id="title">ARONNO / Applied engineering lab</title><desc id="desc">Editorial portfolio hero with dimensional A monogram and materials science/software theme.</desc>
+<defs>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#d8dce1" stroke-width="1"/></pattern>
+<linearGradient id="face" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#204af1"/><stop offset="1" stop-color="#102235"/></linearGradient>
+<clipPath id="clip"><rect x="1" y="1" width="998" height="348" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+ <rect width="1000" height="350" fill="#f4f2ec"/>
+ <rect x="605" width="395" height="350" fill="url(#grid)"/>
+ <path d="M602 0V350M605 33H965M605 315H965" stroke="#c8cbd1" stroke-width="1"/>
+ <g font-family="Arial, Helvetica, sans-serif">
+  <text x="33" y="34" font-size="13" font-weight="700" fill="#204af1" letter-spacing="2.6">ARONNO / SELECTED WORK</text>
+  <text x="34" y="56" font-size="12" fill="#53616f" letter-spacing="1.2">APPLIED ENGINEERING LAB / PORTFOLIO</text>
+  <text x="32" y="135" font-size="64" font-weight="700" letter-spacing="-4" fill="#111a25">Engineering.</text>
+  <text x="31" y="208" font-size="76" font-weight="700" letter-spacing="-4.7" fill="#204af1">With evidence.</text>
+  <rect x="35" y="224" width="65" height="4" fill="#204af1"/>
+  <text x="35" y="258" font-size="21" font-weight="700" fill="#111a25">Materials science × software</text>
+  <text x="35" y="283" font-size="16" fill="#53616f">Experiments, numerical methods, practical tools.</text>
+  <text x="35" y="325" font-size="12" font-weight="700" fill="#53616f" letter-spacing="1.5">ARONNO01 / FIELD NOTES</text>
+  <text x="972" y="34" font-size="11" text-anchor="end" fill="#53616f" letter-spacing="1.1">FIG. 00 / MONOGRAM</text>
+  <text x="972" y="327" font-size="11" text-anchor="end" fill="#53616f" letter-spacing="1.1">APPLIED COMPUTATION</text>
+ </g>
+ <!-- Dimensional truss monogram, independent of embedded scripts or external images. -->
+ <g stroke="#204af1" stroke-opacity=".3" fill="none">
+  <circle cx="799" cy="175" r="123"/><circle cx="799" cy="175" r="101"/><path d="M642 175H956M799 40V310" stroke-dasharray="4 4"/>
+ </g>
+ <path d="M665 271L769 73H801L905 271H864L843 228H727L705 271Z M751 181H819L785 112Z" fill="#e0e7ff" fill-rule="evenodd" stroke="#204af1" stroke-width="1.3" opacity="0.28"/><path d="M670 268L774 70H806L910 268H869L848 225H732L710 268Z M756 178H824L790 109Z" fill="#e0e7ff" fill-rule="evenodd" stroke="#204af1" stroke-width="1.3" opacity="0.35000000000000003"/><path d="M675 265L779 67H811L915 265H874L853 222H737L715 265Z M761 175H829L795 106Z" fill="#e0e7ff" fill-rule="evenodd" stroke="#204af1" stroke-width="1.3" opacity="0.42000000000000004"/><path d="M680 262L784 64H816L920 262H879L858 219H742L720 262Z M766 172H834L800 103Z" fill="#e0e7ff" fill-rule="evenodd" stroke="#204af1" stroke-width="1.3" opacity="0.49000000000000005"/><path d="M685 259L789 61H821L925 259H884L863 216H747L725 259Z M771 169H839L805 100Z" fill="#e0e7ff" fill-rule="evenodd" stroke="#204af1" stroke-width="1.3" opacity="0.56"/><path d="M690 256L794 58H826L930 256H889L868 213H752L730 256Z M776 166H844L810 97Z" fill="#e0e7ff" fill-rule="evenodd" stroke="#204af1" stroke-width="1.3" opacity="0.6300000000000001"/><path d="M695 253L799 55H831L935 253H894L873 210H757L735 253Z M781 163H849L815 94Z" fill="url(#face)" fill-rule="evenodd" stroke="#204af1" stroke-width="2" opacity="1"/>
+ <g fill="#204af1"><circle cx="799" cy="52" r="4"/><circle cx="695" cy="254" r="4"/><circle cx="935" cy="253" r="4"/></g>
+ <g font-family="Arial, Helvetica, sans-serif" fill="#53616f" font-size="11"><text x="625" y="62">Y</text><text x="960" y="198">X</text></g>
+</g><rect x="1" y="1" width="998" height="348" rx="14" fill="none" stroke="#c8cbd1"/>
+</svg>
