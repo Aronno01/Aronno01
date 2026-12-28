@@ -6,7 +6,7 @@
 <path d="M85 320L585 100" fill="none" stroke="#204af1" stroke-width="5" stroke-linecap="round"/>
 <path d="M85 320L710 100" fill="none" stroke="#ad451b" stroke-width="5" stroke-dasharray="10 9" stroke-linecap="round"/>
 <circle cx="585" cy="100" r="6" fill="#204af1"/><circle cx="710" cy="100" r="6" fill="#ad451b"/>
-<rect x="110" y="113" width="256" height="70" rx="8" fill="#f4f2ec" stroke="#c8cbd1"/>
+<rect x="110" y="113" width="282" height="70" rx="8" fill="#f4f2ec" stroke="#c8cbd1"/>
 <path d="M124 135h32" stroke="#204af1" stroke-width="5"/><text x="165" y="141" font-size="19" font-weight="700" fill="#204af1">200 GPa · corrected</text>
 <path d="M124 163h32" stroke="#ad451b" stroke-width="5" stroke-dasharray="8 6"/><text x="165" y="169" font-size="19" font-weight="700" fill="#ad451b">160 GPa · uncorrected</text>
 <text x="397.5" y="390" text-anchor="middle" font-weight="700" font-size="22" fill="#111a25">Engineering strain (%)</text>
