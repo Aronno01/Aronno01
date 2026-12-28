@@ -1,31 +1,42 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" alt="Aronno — Engineering through code" width="100%">
+  <img src="./assets/profile-banner.svg" alt="Aronno — Engineering through code. Materials science, software, and scientific computing." width="100%">
 </p>
 
-## About
+<p align="center">
+  <a href="https://github.com/Aronno01/MatLens"><b>MatLens</b></a> &nbsp;·&nbsp;
+  <a href="https://aronno01.github.io/MatLens/"><b>Live demo</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/Aronno01?tab=repositories"><b>All repositories</b></a>
+</p>
 
-I build practical software at the intersection of materials science, data analysis, and automation. My focus is turning technical problems into tools that are easy to use, inspect, and verify.
+## 01 / About me
 
-## Featured work
+I build practical software at the intersection of **materials science, scientific computing, and automation**. I am interested in turning experimental data and technical workflows into transparent, reproducible tools.
 
-| Project | What it does | Stack |
-| :--- | :--- | :--- |
-| **[MatLens](https://github.com/Aronno01/MatLens)** · [Live app](https://aronno01.github.io/MatLens/) | Browser-based tensile-test analysis: stress–strain reconstruction, regression, sensitivity analysis, and reproducible exports. | JavaScript · SVG · Canvas |
-| **[AV-Combiner](https://github.com/Aronno01/AV-Combiner)** | Desktop utility for combining video and audio files with FFmpeg. | Python · FFmpeg |
+## 02 / Featured builds
 
-### Engineering verification
+[![MatLens — scientific tensile analysis](./assets/matlens-card.svg)](https://github.com/Aronno01/MatLens)
 
-MatLens v0.2.0 includes 54 passing automated tests, a [worked verification guide](https://github.com/Aronno01/MatLens/blob/main/docs/verification.md), and synthetic reference datasets with known expected results. It is intended for educational and exploratory analysis rather than certified testing.
+**MatLens** reconstructs engineering stress–strain data, evaluates regression and fitting-range sensitivity, and exports reproducible results. It includes synthetic examples with analytically known answers and **54 passing automated tests** in v0.2.0. Intended for exploratory and educational use, not certified testing.
 
-## Areas of interest
+[**Launch the live app ↗**](https://aronno01.github.io/MatLens/) · [Source code ↗](https://github.com/Aronno01/MatLens) · [Verification guide ↗](https://github.com/Aronno01/MatLens/blob/main/docs/verification.md)
 
-- **Materials engineering:** mechanical behavior, experimental data, and quantitative analysis.
-- **Scientific computing:** numerical methods, regression, visualization, and verification.
-- **Software:** browser applications, local-first workflows, and practical automation.
+[![AV-Combiner — media automation](./assets/av-combiner-card.svg)](https://github.com/Aronno01/AV-Combiner)
 
-## Approach
+**AV-Combiner** is a desktop utility for combining audio and video files using FFmpeg.
+
+[**Explore the repository ↗**](https://github.com/Aronno01/AV-Combiner)
+
+## 03 / Engineering toolkit
+
+![JavaScript, Python, FFmpeg and numerical methods](./assets/toolkit.svg)
+
+**Technical interests:** mechanical behaviour, experimental data analysis, regression, SVG and Canvas visualization, browser applications, and practical automation.
+
+## 04 / How I build
+
+![Define, model, verify, document](./assets/workflow.svg)
 
 **Build something useful. Make the assumptions explicit. Test the results. Document what matters.**
 
 ---
-<sub>Explore the repositories above for the source code, project details, and limitations.</sub>
+<p align="center"><sub>ARONNO01 · MATERIALS SCIENCE × SOFTWARE ENGINEERING</sub></p>

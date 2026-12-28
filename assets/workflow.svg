@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="124" viewBox="0 0 1000 124" role="img" aria-labelledby="title desc">
+<title id="title">How I build</title><desc id="desc">Four stages of the engineering workflow: define, model, verify, document.</desc>
+
+<rect x="1" y="1" width="998" height="122" rx="16" fill="#151f30" stroke="#384963"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<g transform="translate(25 26)"><circle cx="14" cy="14" r="14" fill="#254b4b" stroke="#489d8e"/><text x="14" y="18" text-anchor="middle" fill="#a2f4db" font-size="11" font-weight="700">01</text><text x="0" y="55" font-size="15" font-weight="700" fill="#e9f2fa" letter-spacing="1.3">DEFINE</text><text x="0" y="75" font-size="11" fill="#a6b7cb">Understand the problem</text><path d="M213 15H229M224 10L229 15L224 20" stroke="#6683a5" fill="none" stroke-width="1.8"/></g>
+<g transform="translate(271 26)"><circle cx="14" cy="14" r="14" fill="#254b4b" stroke="#489d8e"/><text x="14" y="18" text-anchor="middle" fill="#a2f4db" font-size="11" font-weight="700">02</text><text x="0" y="55" font-size="15" font-weight="700" fill="#e9f2fa" letter-spacing="1.3">MODEL</text><text x="0" y="75" font-size="11" fill="#a6b7cb">Make assumptions explicit</text><path d="M213 15H229M224 10L229 15L224 20" stroke="#6683a5" fill="none" stroke-width="1.8"/></g>
+<g transform="translate(517 26)"><circle cx="14" cy="14" r="14" fill="#254b4b" stroke="#489d8e"/><text x="14" y="18" text-anchor="middle" fill="#a2f4db" font-size="11" font-weight="700">03</text><text x="0" y="55" font-size="15" font-weight="700" fill="#e9f2fa" letter-spacing="1.3">VERIFY</text><text x="0" y="75" font-size="11" fill="#a6b7cb">Test against known results</text><path d="M213 15H229M224 10L229 15L224 20" stroke="#6683a5" fill="none" stroke-width="1.8"/></g>
+<g transform="translate(763 26)"><circle cx="14" cy="14" r="14" fill="#254b4b" stroke="#489d8e"/><text x="14" y="18" text-anchor="middle" fill="#a2f4db" font-size="11" font-weight="700">04</text><text x="0" y="55" font-size="15" font-weight="700" fill="#e9f2fa" letter-spacing="1.3">DOCUMENT</text><text x="0" y="75" font-size="11" fill="#a6b7cb">Make results reproducible</text></g>
+</g>
+</svg>

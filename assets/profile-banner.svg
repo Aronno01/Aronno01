@@ -1,26 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="244" viewBox="0 0 1000 244" role="img" aria-labelledby="title desc">
-<title id="title">Aronno — Engineering through code</title>
-<desc id="desc">Minimal dark navy banner with a schematic stress-strain curve and cyan grid.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="310" viewBox="0 0 1000 310" role="img" aria-labelledby="title desc">
+<title id="title">Aronno — Engineering through code</title><desc id="desc">Graphite and indigo engineering portfolio banner, with a schematic material response curve.</desc>
+
 <defs>
- <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101827"/><stop offset="1" stop-color="#152941"/></linearGradient>
- <linearGradient id="line" x2="1" y2="0"><stop stop-color="#4CD6B6"/><stop offset="1" stop-color="#81BCFF"/></linearGradient>
- <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#83abcc" stroke-opacity=".10"/></pattern>
+<linearGradient id="background" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#101624"/><stop offset=".63" stop-color="#141d30"/><stop offset="1" stop-color="#24304c"/></linearGradient>
+<radialGradient id="bloom"><stop stop-color="#7388ff" stop-opacity=".24"/><stop offset="1" stop-color="#7388ff" stop-opacity="0"/></radialGradient>
+<linearGradient id="accent"><stop stop-color="#55e5bd"/><stop offset="1" stop-color="#a6baff"/></linearGradient>
+<pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" stroke="#9fbbdc" stroke-opacity=".11" fill="none"/></pattern>
+<clipPath id="outer"><rect x="1" y="1" width="998" height="308" rx="21"/></clipPath>
 </defs>
-<rect x="1" y="1" width="998" height="242" rx="22" fill="url(#bg)" stroke="#2a4059"/>
-<path d="M620 1H978Q999 1 999 23V221Q999 243 978 243H620Z" fill="url(#grid)"/>
+<g clip-path="url(#outer)">
+<rect width="1000" height="310" fill="url(#background)"/>
+<ellipse cx="850" cy="135" rx="310" ry="205" fill="url(#bloom)"/>
+<path d="M584 0H1000V310H584Z" fill="url(#grid)"/>
+<g fill="none" stroke="#a2b5d6" stroke-opacity=".12"><circle cx="822" cy="155" r="124"/><circle cx="822" cy="155" r="97"/><circle cx="822" cy="155" r="70"/><path d="M698 155H946M822 31V279"/></g>
+<rect x="43" y="33" width="39" height="39" rx="9" fill="#60e2bd"/>
+<path d="M52 61L62 43L73 61M56 55H69" fill="none" stroke="#112435" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <g font-family="Arial, Helvetica, sans-serif">
- <text x="53" y="53" font-size="13" font-weight="700" fill="#71d8c0" letter-spacing="3">PORTFOLIO / SELECTED WORK</text>
- <text x="50" y="123" font-size="66" font-weight="700" fill="#F4F8FF" letter-spacing="-3">ARONNO</text>
- <text x="54" y="164" font-size="23" fill="#C4D5E8" letter-spacing=".1">Engineering through code.</text>
- <text x="54" y="202" font-size="13" fill="#A1B8CE" letter-spacing="1.5">MATERIALS SCIENCE  •  COMPUTATION  •  AUTOMATION</text>
- <g transform="translate(678 35)">
-  <path d="M0 149V0M0 149H267" fill="none" stroke="#57718d" stroke-width="1.5"/>
-  <path d="M0 149 L21 106 L47 55 C66 34 83 40 109 31 S157 13 186 20 S229 32 248 69" fill="none" stroke="url(#line)" stroke-width="4" stroke-linecap="round"/>
-  <path d="M0 149L47 55 M47 55V149 M186 20V149" stroke="#779bb9" stroke-width="1" stroke-dasharray="4 5" fill="none"/>
-  <circle cx="47" cy="55" r="4.5" fill="#71d8c0"/><circle cx="186" cy="20" r="4.5" fill="#81bcff"/>
-  <text x="1" y="-10" font-size="11" fill="#A1B8CE" letter-spacing="1">STRESS</text>
-  <text x="267" y="170" font-size="11" fill="#A1B8CE" letter-spacing="1" text-anchor="end">STRAIN</text>
-  <text x="267" y="190" font-size="10" fill="#748da5" text-anchor="end">SCHEMATIC · NOT EXPERIMENTAL DATA</text>
- </g>
+<text x="96" y="49" font-size="12" font-weight="700" fill="#70e6c1" letter-spacing="2.5">ARONNO01</text>
+<text x="96" y="65" font-size="10" fill="#95a9c7" letter-spacing="1.3">ENGINEERING / DEVELOPER PORTFOLIO</text>
+<text x="43" y="139" font-weight="700" font-size="65" letter-spacing="-3.5" fill="#f6f8ff">ARONNO</text>
+<rect x="45" y="154" width="104" height="4" rx="2" fill="url(#accent)"/>
+<text x="45" y="195" font-size="25" font-weight="700" fill="#e3ebfa">Engineering through code.</text>
+<text x="45" y="224" font-size="15" fill="#aebed7">Materials science × software × scientific computing</text>
+<g font-size="10" font-weight="700" letter-spacing="1.15">
+<rect x="45" y="251" width="134" height="28" rx="14" fill="#243749" stroke="#37665c"/><circle cx="59" cy="265" r="3.8" fill="#65e8c1"/><text x="71" y="269" fill="#d3f9eb">BUILD &amp; VERIFY</text>
+<rect x="190" y="251" width="130" height="28" rx="14" fill="#283047" stroke="#4b537a"/><text x="205" y="269" fill="#d4ddff">LOCAL-FIRST</text>
+<rect x="331" y="251" width="129" height="28" rx="14" fill="#283047" stroke="#4b537a"/><text x="348" y="269" fill="#d4ddff">OPEN SOURCE</text>
 </g>
+</g>
+<g transform="translate(626 35)">
+<rect width="330" height="240" rx="17" fill="#111b2c" fill-opacity=".85" stroke="#405171"/>
+<g font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing="1.25"><text x="19" y="25" fill="#7ce3c6" font-weight="700">01 / MATERIAL RESPONSE</text><text x="312" y="25" fill="#93a5c6" text-anchor="end">SCHEMATIC</text></g>
+<rect x="20" y="40" width="290" height="156" rx="6" fill="url(#grid)" stroke="#283951"/>
+<path d="M37 181V56M37 181H296" stroke="#6c87a8" stroke-width="1.5" fill="none"/>
+<path d="M37 181L73 100C89 66 113 84 140 72S201 52 224 62 266 86 280 111L280 181Z" fill="#67dec1" fill-opacity=".08"/>
+<path d="M37 181L73 100C89 66 113 84 140 72S201 52 224 62 266 86 280 111" stroke="url(#accent)" stroke-width="4" stroke-linecap="round" fill="none"/>
+<g stroke="#80dcca" stroke-opacity=".4" stroke-dasharray="4 4" fill="none"><path d="M73 100V181M224 62V181"/></g>
+<circle cx="73" cy="100" r="4.5" fill="#64e6be"/><circle cx="224" cy="62" r="4.5" fill="#aabbff"/>
+<g font-size="10" font-family="Arial, Helvetica, sans-serif" fill="#aebfd5"><text x="44" y="54">σ</text><text x="283" y="193">ε</text><text x="22" y="219">MODEL → TEST → DOCUMENT</text><text x="308" y="219" text-anchor="end" fill="#7187a6">NOT MEASURED DATA</text></g>
+</g>
+</g>
+<rect x="1" y="1" width="998" height="308" rx="21" stroke="#384763" fill="none"/>
 </svg>
