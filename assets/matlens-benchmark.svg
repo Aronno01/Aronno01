@@ -24,7 +24,7 @@
  <path d="M405 315L950 117" fill="none" stroke="#ad451b" stroke-width="4" stroke-dasharray="8 7" stroke-linecap="round"/>
  <circle cx="841" cy="117" r="5" fill="#204af1"/><circle cx="950" cy="117" r="5" fill="#ad451b"/>
  <text x="835" y="109" text-anchor="end" font-weight="700" font-size="13" fill="#204af1">200 GPa</text>
- <text x="942" y="137" text-anchor="end" font-weight="700" font-size="13" fill="#ad451b">160 GPa</text>
+ <text x="942" y="158" text-anchor="end" font-weight="700" font-size="13" fill="#ad451b">160 GPa</text>
  <text x="677.5" y="357" text-anchor="middle" font-size="13" font-weight="700" fill="#111a25">Engineering strain (%)</text>
  <text x="405" y="106" font-size="11" fill="#53616f">Stress (MPa)</text>
  <text x="405" y="382" font-size="11" fill="#53616f">SYNTHETIC DATA · NOT EXPERIMENTAL OR CERTIFICATION EVIDENCE</text>

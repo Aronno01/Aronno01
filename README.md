@@ -54,10 +54,8 @@ A desktop application for combining video and audio files using FFmpeg. A small 
 
 ## Toolbox & direction
 
-| Build | Explore |
-| :--- | :--- |
-| JavaScript · Python · HTML/CSS · SVG | Mechanics · numerical methods · experimental data |
-| Browser data tools · media automation | Reproducibility · engineering visualization |
+- **Build:** JavaScript · Python · HTML/CSS · SVG · browser data tools · media automation.
+- **Explore:** Mechanics · numerical methods · experimental data · reproducibility · engineering visualization.
 
 **Define the problem. Model it. Verify the result. Document the limits.**
 
