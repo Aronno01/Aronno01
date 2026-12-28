@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="244" viewBox="0 0 1000 244" role="img" aria-labelledby="title desc">
+<title id="title">Aronno — Engineering through code</title>
+<desc id="desc">Minimal dark navy banner with a schematic stress-strain curve and cyan grid.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101827"/><stop offset="1" stop-color="#152941"/></linearGradient>
+ <linearGradient id="line" x2="1" y2="0"><stop stop-color="#4CD6B6"/><stop offset="1" stop-color="#81BCFF"/></linearGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#83abcc" stroke-opacity=".10"/></pattern>
+</defs>
+<rect x="1" y="1" width="998" height="242" rx="22" fill="url(#bg)" stroke="#2a4059"/>
+<path d="M620 1H978Q999 1 999 23V221Q999 243 978 243H620Z" fill="url(#grid)"/>
+<g font-family="Arial, Helvetica, sans-serif">
+ <text x="53" y="53" font-size="13" font-weight="700" fill="#71d8c0" letter-spacing="3">PORTFOLIO / SELECTED WORK</text>
+ <text x="50" y="123" font-size="66" font-weight="700" fill="#F4F8FF" letter-spacing="-3">ARONNO</text>
+ <text x="54" y="164" font-size="23" fill="#C4D5E8" letter-spacing=".1">Engineering through code.</text>
+ <text x="54" y="202" font-size="13" fill="#A1B8CE" letter-spacing="1.5">MATERIALS SCIENCE  •  COMPUTATION  •  AUTOMATION</text>
+ <g transform="translate(678 35)">
+  <path d="M0 149V0M0 149H267" fill="none" stroke="#57718d" stroke-width="1.5"/>
+  <path d="M0 149 L21 106 L47 55 C66 34 83 40 109 31 S157 13 186 20 S229 32 248 69" fill="none" stroke="url(#line)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M0 149L47 55 M47 55V149 M186 20V149" stroke="#779bb9" stroke-width="1" stroke-dasharray="4 5" fill="none"/>
+  <circle cx="47" cy="55" r="4.5" fill="#71d8c0"/><circle cx="186" cy="20" r="4.5" fill="#81bcff"/>
+  <text x="1" y="-10" font-size="11" fill="#A1B8CE" letter-spacing="1">STRESS</text>
+  <text x="267" y="170" font-size="11" fill="#A1B8CE" letter-spacing="1" text-anchor="end">STRAIN</text>
+  <text x="267" y="190" font-size="10" fill="#748da5" text-anchor="end">SCHEMATIC · NOT EXPERIMENTAL DATA</text>
+ </g>
+</g>
+</svg>
