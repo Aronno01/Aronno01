@@ -3,62 +3,51 @@
   <img src="./assets/signal-hero.svg" alt="Aronno — I build engineering software. Materials science, numerical methods, tools." width="100%">
 </picture>
 
-<p align="center">
-  <a href="https://aronno01.github.io/MatLens/"><b>Live lab ↗</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/Aronno01/MatLens"><b>Source ↗</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/Aronno01/MatLens/blob/main/docs/verification.md"><b>Lab notes ↗</b></a>
-</p>
-
-I'm Aronno. I build browser-based scientific tools and practical software around materials engineering, numerical analysis and automation. I like work that can be run, inspected and reproduced.
+I’m Aronno. I build scientific software for materials engineering, numerical analysis and practical automation. I focus on tools you can run, inspect and reproduce.
 
 ## Start here
 
-- **[01 · Try MatLens](https://aronno01.github.io/MatLens/)** — open the tensile-test analysis workspace; no installation required.
-- **[02 · Reproduce a benchmark](https://github.com/Aronno01/MatLens/blob/main/docs/verification.md)** — follow the documented verification steps using the synthetic datasets.
-- **[03 · Explore AV-Combiner](https://github.com/Aronno01/AV-Combiner)** — a desktop audio/video combination utility.
+- **[Try MatLens ↗](https://aronno01.github.io/MatLens/)** — tensile-test analysis in your browser, no installation.
+- **[Reproduce a benchmark ↗](https://github.com/Aronno01/MatLens#try-the-scientific-workflow)** — use the same synthetic data and settings.
+- **[Explore AV-Combiner ↗](https://github.com/Aronno01/AV-Combiner)** — a Windows utility for joining video and audio.
 
-## On my workbench / MatLens
+## 01 / MatLens
 
-<p><b>Latest update: v0.2.0</b> · 54 passing automated tests · educational and exploratory analysis</p>
+**Scientific tensile analysis** · v0.2.0 · [54 passing automated tests](https://github.com/Aronno01/MatLens/blob/main/docs/verification.md)
 
-<a href="https://github.com/Aronno01/MatLens">
+MatLens turns force–extension or stress–strain observations into fitted mechanical properties, residual plots, sensitivity analyses and reproducible exports. Processing stays in your browser. It is an educational and exploratory tool, not a certified testing system.
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/matlens-benchmark-dark.svg">
-  <img src="./assets/matlens-benchmark.svg" width="100%" alt="Synthetic tensile benchmark: 160 GPa uncorrected crosshead versus 200 GPa corrected crosshead and direct extensometer.">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/benchmark-readable-dark.svg">
+  <img src="./assets/benchmark-readable.svg" width="100%" alt="Synthetic tensile benchmark: corrected crosshead and direct extensometer reach 200 MPa at 0.100% strain (200 GPa); uncorrected crosshead at 0.125% (160 GPa).">
 </picture>
-</a>
 
-The update addresses an important measurement distinction: a crosshead records machine compliance as well as specimen deformation, while a direct extensometer measures specimen extension. The synthetic check verifies the corrected and direct slopes agree at 200 GPa. These data are constructed, not real experimental results.
+**160 → 200 GPa:** accounting for machine compliance recovers the intended synthetic specimen stiffness. A direct extensometer needs no machine correction. The chart uses synthetic data, not experimental results.
 
-`JavaScript` · `Numerical analysis` · `SVG / Canvas` · `Local-first`
+[**Open MatLens ↗**](https://aronno01.github.io/MatLens/) · [Source](https://github.com/Aronno01/MatLens) · [Methodology](https://github.com/Aronno01/MatLens/blob/main/docs/methodology.md)
 
-[**Open MatLens ↗**](https://aronno01.github.io/MatLens/) &nbsp;·&nbsp; [Methodology ↗](https://github.com/Aronno01/MatLens/blob/main/docs/methodology.md) &nbsp;·&nbsp; [Source ↗](https://github.com/Aronno01/MatLens)
+### Reproduce it yourself
 
-### Experiments you can reproduce
+Use a rectangular specimen of **10 × 2 mm** and **50 mm** gauge length. Import as raw force–extension with the correct measurement source.
 
-| Experiment | Evidence |
-| :--- | :--- |
-| Machine compliance | [Synthetic crosshead data](https://github.com/Aronno01/MatLens/blob/main/examples/synthetic-crosshead.csv): 160 GPa uncorrected, 200 GPa corrected |
-| Direct measurement | [Extensometer data](https://github.com/Aronno01/MatLens/blob/main/examples/synthetic-extensometer.csv): 200 GPa; invalid double correction blocked |
-| Numerical verification | [Verification guide](https://github.com/Aronno01/MatLens/blob/main/docs/verification.md): regression, sensitivity and proof stress |
+- [Crosshead data](https://github.com/Aronno01/MatLens/blob/main/examples/synthetic-crosshead.csv): stiffness **0 N/mm → 160 GPa**; **320,000 N/mm → 200 GPa**.
+- [Extensometer data](https://github.com/Aronno01/MatLens/blob/main/examples/synthetic-extensometer.csv): **0 N/mm → 200 GPa**; positive stiffness is rejected.
+- [Full verification record](https://github.com/Aronno01/MatLens/blob/main/docs/verification.md): regression, sensitivity, proof stress and test instructions.
 
-## Other selected work
+## 02 / AV-Combiner
 
-<a href="https://github.com/Aronno01/AV-Combiner">
+**Two streams. One output.** A desktop tool for combining video and audio with FFmpeg, including stream-copy when formats are compatible.
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/av-flow-dark.svg">
-  <img src="./assets/av-flow.svg" width="100%" alt="AV-Combiner: two streams, one output. Python and FFmpeg.">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/av-readable-dark.svg">
+  <img src="./assets/av-readable.svg" width="100%" alt="Video and audio inputs feed FFmpeg to produce a single output file.">
 </picture>
-</a>
 
-**[AV-Combiner ↗](https://github.com/Aronno01/AV-Combiner)** — media utility for joining video and audio using FFmpeg.
+[**Windows release ↗**](https://github.com/Aronno01/AV-Combiner/releases/tag/v1.0.0) · [Source & setup](https://github.com/Aronno01/AV-Combiner)
 
 ## Toolkit
 
 - **Build:** JavaScript · Python · HTML/CSS · SVG · FFmpeg.
-- **Explore:** mechanical behaviour · experimental data · numerical methods · engineering visualization.
+- **Explore:** mechanics of materials · experimental data · numerical methods · engineering visualization.
 
 **Define. Model. Test. Document.**
-
----
-<sub>Aronno01 / Selected work, reproducible examples and ongoing learning.</sub>

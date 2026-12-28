@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420" role="img" aria-labelledby="title desc"><title id="title">Synthetic tensile benchmark</title><desc id="desc">Corrected crosshead and extensometer: 200 MPa at 0.100 percent. Uncorrected crosshead: 200 MPa at 0.125 percent. Synthetic data.</desc>
+<rect x="1" y="1" width="758" height="418" rx="16" fill="#f4f2ec" stroke="#c8cbd1"/>
+<g font-family="Arial, Helvetica, sans-serif"><text x="28" y="41" font-size="27" font-weight="700" fill="#111a25">Synthetic tensile benchmark</text><text x="28" y="74" font-size="19" fill="#53616f">Stress (MPa)</text><text x="730" y="74" text-anchor="end" font-size="19" font-weight="700" fill="#53616f">SYNTHETIC DATA</text>
+<g fill="#53616f" font-size="17"><path d="M85 320H710" stroke="#d4d9e2"/><text x="73" y="326" text-anchor="end">0</text><path d="M85 265H710" stroke="#d4d9e2"/><text x="73" y="271" text-anchor="end">50</text><path d="M85 210H710" stroke="#d4d9e2"/><text x="73" y="216" text-anchor="end">100</text><path d="M85 155H710" stroke="#d4d9e2"/><text x="73" y="161" text-anchor="end">150</text><path d="M85 100H710" stroke="#d4d9e2"/><text x="73" y="106" text-anchor="end">200</text><path d="M85 100V320" stroke="#d4d9e2"/><text x="85" y="350" text-anchor="middle">0</text><path d="M210 100V320" stroke="#d4d9e2"/><text x="210" y="350" text-anchor="middle">0.025</text><path d="M335 100V320" stroke="#d4d9e2"/><text x="335" y="350" text-anchor="middle">0.050</text><path d="M460 100V320" stroke="#d4d9e2"/><text x="460" y="350" text-anchor="middle">0.075</text><path d="M585 100V320" stroke="#d4d9e2"/><text x="585" y="350" text-anchor="middle">0.100</text><path d="M710 100V320" stroke="#d4d9e2"/><text x="710" y="350" text-anchor="middle">0.125</text></g>
+<path d="M85 100V320H710" stroke="#53616f" stroke-width="2" fill="none"/>
+<path d="M85 320L585 100" fill="none" stroke="#204af1" stroke-width="5" stroke-linecap="round"/>
+<path d="M85 320L710 100" fill="none" stroke="#ad451b" stroke-width="5" stroke-dasharray="10 9" stroke-linecap="round"/>
+<circle cx="585" cy="100" r="6" fill="#204af1"/><circle cx="710" cy="100" r="6" fill="#ad451b"/>
+<rect x="110" y="113" width="256" height="70" rx="8" fill="#f4f2ec" stroke="#c8cbd1"/>
+<path d="M124 135h32" stroke="#204af1" stroke-width="5"/><text x="165" y="141" font-size="19" font-weight="700" fill="#204af1">200 GPa · corrected</text>
+<path d="M124 163h32" stroke="#ad451b" stroke-width="5" stroke-dasharray="8 6"/><text x="165" y="169" font-size="19" font-weight="700" fill="#ad451b">160 GPa · uncorrected</text>
+<text x="397.5" y="390" text-anchor="middle" font-weight="700" font-size="22" fill="#111a25">Engineering strain (%)</text>
+</g></svg>
