@@ -14,7 +14,11 @@ If Wi-Fi drops during an upload, the PC remembers the last verified chunk. Selec
 
 ### [AV-Combiner](https://github.com/Aronno01/AV-Combiner)
 
-A Windows app for combining separate audio and video files with FFmpeg. Compatible streams can be copied without re-encoding.
+I built AV Combiner for recordings where the video and microphone audio end up in separate files. You can replace the camera audio or keep both tracks and switch between them in your player.
+
+The redesigned Windows app shows exactly what FFmpeg plans to copy or encode. **Strict copy** keeps compatible streams intact and stops if a conversion would be required.
+
+[See the workbench](https://github.com/Aronno01/AV-Combiner/blob/main/docs/av-combiner.png) · [Explore the FFmpeg tests](https://github.com/Aronno01/AV-Combiner/tree/main/tests/integration)
 
 ---
 
