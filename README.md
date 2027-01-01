@@ -12,13 +12,11 @@ If Wi-Fi drops during an upload, the PC remembers the last verified chunk. Selec
 
 [**Download for Windows**](https://github.com/Aronno01/TransferRelay/releases/latest) · [Source code](https://github.com/Aronno01/TransferRelay) · [How I tested it](https://github.com/Aronno01/TransferRelay/blob/main/docs/VERIFICATION.md)
 
-### [AV-Combiner](https://github.com/Aronno01/AV-Combiner)
+### <img src="assets/splice.png" width="24" alt=""> [Splice](https://github.com/Aronno01/AV-Combiner)
 
-I built AV Combiner for recordings where the video and microphone audio end up in separate files. You can replace the camera audio or keep both tracks and switch between them in your player.
+I built Splice for recordings where the camera and microphone save separate files. Drop in both files to replace the camera audio or keep both tracks. **Strict copy** preserves compatible streams without re-encoding.
 
-The redesigned Windows app shows exactly what FFmpeg plans to copy or encode. **Strict copy** keeps compatible streams intact and stops if a conversion would be required.
-
-[See the workbench](https://github.com/Aronno01/AV-Combiner/blob/main/docs/av-combiner.png) · [Explore the FFmpeg tests](https://github.com/Aronno01/AV-Combiner/tree/main/tests/integration)
+[Download for Windows](https://github.com/Aronno01/AV-Combiner/releases/latest) · [See the interface](https://github.com/Aronno01/AV-Combiner/blob/main/docs/splice.png) · [Explore the FFmpeg tests](https://github.com/Aronno01/AV-Combiner/tree/main/tests/integration)
 
 ---
 
