@@ -12,11 +12,11 @@ If Wi-Fi drops during an upload, the PC remembers the last verified chunk. Selec
 
 [**Download for Windows**](https://github.com/Aronno01/TransferRelay/releases/latest) · [Source code](https://github.com/Aronno01/TransferRelay) · [How I tested it](https://github.com/Aronno01/TransferRelay/blob/main/docs/VERIFICATION.md)
 
-### <img src="assets/splice.png" width="24" alt=""> [Splice](https://github.com/Aronno01/AV-Combiner)
+### <img src="assets/splice.png" width="24" alt=""> [Splice](https://github.com/Aronno01/Splice)
 
 I built Splice for recordings where the camera and microphone save separate files. Drop in both files to replace the camera audio or keep both tracks. **Strict copy** preserves compatible streams without re-encoding.
 
-[Download for Windows](https://github.com/Aronno01/AV-Combiner/releases/latest) · [See the interface](https://github.com/Aronno01/AV-Combiner/blob/main/docs/splice.png) · [Explore the FFmpeg tests](https://github.com/Aronno01/AV-Combiner/tree/main/tests/integration)
+[Download for Windows](https://github.com/Aronno01/Splice/releases/latest) · [See the interface](https://github.com/Aronno01/Splice/blob/main/docs/splice.png) · [Explore the FFmpeg tests](https://github.com/Aronno01/Splice/tree/main/tests/integration)
 
 ---
 
